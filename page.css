@@ -1,0 +1,13 @@
+*{
+    background-color: black;
+}
+
+.sample{
+    text-align: center;
+    border: 1px solid white;
+    height: 60vh;
+}
+
+button{
+    font-size: 20px;
+}

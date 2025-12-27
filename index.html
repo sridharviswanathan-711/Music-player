@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="page.css">
+</head>
+<script>
+  function switchPlay() {
+    const btn = document.getElementById("switchBtn");
+
+    if (btn.innerHTML === "▶") {
+      btn.innerHTML = "⏸";
+    } else {
+      btn.innerHTML = "▶";
+    }
+  }
+</script>
+
+<body>
+    <div class="sample">
+        <h2 style="color:crimson; text-align: center;">Music Player</h2>
+        <img src="song.jpeg" alt="image">
+        <h3 style="color: red;">Verithanam(From "Bigil")</h2>
+        <h3 style="color: red;">Song - A.R Rahman, Vijay, Vivek</h2>
+        <button style="color: white;">⏮</button>
+        <button id="switchBtn" style="color: white;" onclick="switchPlay()">▶</button>n>
+        <button style="color: white;">⏭</button>
+    </div>
+    
+</body>
+</html>
